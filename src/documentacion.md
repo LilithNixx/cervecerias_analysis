@@ -1,17 +1,21 @@
 # Proyecto de Análisis de Gimnasios en La Plata
 
 ## 1. Objetivo del análisis
-Determina cuántas cervecerías hay en La Plata y si hay alguna zona donde esté libre para poner una
+Determina cuántas cervecerías hay en La Plata y si hay alguna zona donde esté libre para poner una.
 
 ---
 
 ## 2. Descripción de los datos
-- **Fuente de datos 1:** Censo 2023  
-  - Columnas principales: `barrio`, `poblacion`, `area_km2`, etc.
-- **Fuente de datos 2:** Directorio de gimnasios  
-  - Columnas principales: `nombre`, `barrio`, `coordenadas`, `capacidad`, `tipo`, etc.
-- **Formato de datos:** CSV, GeoJSON.
-- **Notas sobre los datos:** aquí podés comentar errores, valores faltantes, o peculiaridades.
+- **Fuente de datos 1:** Barrios
+  - Columnas principales: 'element', 'id', 'name', 'place', 'population', etc.
+- **Fuente de datos 2:** Directorio de cervecerias OSM  
+  - Columnas principales: 'element', 'id', 'amenity', 'name', 'addr:city', 'addr:country',
+       'addr:housenumber', 'addr:street', 'phone', 'brewery', etc.
+  **Fuente de datos 3:** Directorio de cervecerias xlsx.
+  - Columnas principales: 'name', 'address'.
+
+- **Formato de datos:** GeoJSON.
+- **Notas sobre los datos:** Se unieron los archivos barrios_la_plata.geojson y data/cervecerias.xlsx para expandir la cantidad de cervecerías disponibles.
 
 ---
 
