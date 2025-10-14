@@ -30,7 +30,12 @@ data/
   ├─ processed/             # Datos procesados (combinados y buffers)
 
 docs/
-  └─ mapa_cervecerias.html  # Mapa final interactivo
+  ├─ mapa_cervecerias.html  # Mapa final interactivo
+  ├─ map1.png               # Imagen del mapa 1
+  ├─ map2.png               # Imagen del mapa 2
+  ├─ map3.png               # Imagen del mapa 3
+  └─ map4.png               # Imagen del mapa 4
+
 
 ````
 
