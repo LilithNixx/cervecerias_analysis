@@ -21,27 +21,19 @@ Determina cuántas cervecerías hay en La Plata y si hay alguna zona donde esté
 
 ## 3. Limpieza de datos
 Lista los pasos de limpieza que realizaste. Ejemplo:  
-- Se eliminaron filas con coordenadas vacías.  
-- Se corrigieron nombres de barrios para que coincidan con los del censo.  
-- Se eliminaron columnas no utilizadas: `telefono`, `web`, `horarios`.  
-- Se reemplazaron valores faltantes en `capacidad` por la media.
-
+- Se convirtió data/cervecerias.xlsx en data/raw/cervecerias_google_la_plata.geojson.  
+- Se unió data/raw/cervecerias_google_la_plata.geojson con data/raw/cervecerias_la_plata.geojson.  
+- Se convirtieron coordenadas CRS 
 ---
 
 ## 4. Transformaciones y cálculos
 Documenta todos los pasos que realizaste para generar nuevas métricas o preparar los datos. Ejemplo:  
-- Se creó la columna `densidad_poblacion = poblacion / area_km2`.  
-- Se calcularon buffers de 500 y 1000 metros alrededor de cada gimnasio.  
-- Se unieron datos de censo y gimnasios mediante `spatial join`.  
-- Se calcularon totales de gimnasios por barrio y cobertura poblacional.
 
 ---
 
 ## 5. Supuestos y decisiones
 Es importante explicar **por qué hiciste ciertas cosas**:  
-- Los gimnasios sin coordenadas fueron descartados.  
-- Se asumió que cada gimnasio tiene zona de influencia circular.  
-- Se consideraron barrios con población >1000 habitantes para algunos cálculos.
+
 
 ---
 
@@ -55,28 +47,21 @@ Lista las visualizaciones que creaste y su propósito:
 
 ## 7. Testeo y validación
 Explicá cómo verificaste que tus datos y cálculos sean correctos:  
-- Comparación de totales de gimnasios con la fuente oficial.  
-- Verificación de valores extremos o inconsistentes en densidad poblacional.  
-- Chequeo de uniones correctas entre datasets.
+
 
 ---
 
 ## 8. Limitaciones y mejoras futuras
-- Falta de datos completos para algunos barrios.  
-- Supuestos simplificados sobre la zona de influencia de cada gimnasio.  
-- Posibilidad de incluir más variables (precios, horarios, especialidades) para análisis más completo.
+- Dificil conseguir las coordenadas de las cervecerías de forma gratuita.
+- Creé un google sheet con direcciones para geolocalizarlas pero ni Nominatim ni Photon pudieron hacerlo de forma completa.
 
 ---
 
 ## 9. Resultados e insights
 Aquí podés resumir las conclusiones principales de tu análisis. Ejemplo:  
-- Algunos barrios tienen cobertura insuficiente de gimnasios.  
-- La mayor concentración de gimnasios se encuentra en el centro de la ciudad.  
-- Recomendaciones para ubicación de nuevos gimnasios.
+
 
 ---
 
 ## 10. Referencias
-- [Datos abiertos de La Plata](https://datos.laplata.gob.ar)  
-- [Censo 2023](https://www.indec.gob.ar)  
-- Directorio de gimnasios locales
+
