@@ -1,5 +1,3 @@
-¡Perfecto! Te armo **el README completo en Markdown listo para copiar y pegar** tal cual. Todo va en un mismo bloque, no hace falta copiarlo por partes. Solo asegúrate de que las imágenes (`map1.png`, `map2.png`, `map3.png`, `map4.png`) estén en la carpeta `docs/` como mencionaste.
-
 ```markdown
 # Análisis de Cervecerías en La Plata
 
