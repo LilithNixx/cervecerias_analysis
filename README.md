@@ -18,18 +18,19 @@ El objetivo es identificar zonas saturadas y áreas con baja presencia de cervec
 ```
 
 src/
-├─ app.py                  # Archivo principal que ejecuta todo el flujo
-├─ get_data.py             # Descarga datos de barrios y cervecerías OSM
-├─ geocode_google_data.py  # Geocodifica direcciones desde Excel
-├─ combine_datasets.py     # Combina datasets OSM y Excel
-├─ process.py              # Genera buffers alrededor de cervecerías
-└─ interactive_map.py      # Crea mapa interactivo con Folium
+  ├─ app.py                 # Archivo principal que ejecuta todo el flujo
+  ├─ get_data.py            # Descarga datos de barrios y cervecerías OSM
+  ├─ geocode_google_data.py # Geocodifica direcciones desde Excel
+  ├─ combine_datasets.py    # Combina datasets OSM y Excel
+  ├─ process.py             # Genera buffers alrededor de cervecerías
+  └─ interactive_map.py     # Crea mapa interactivo con Folium
 
 data/
-├─ raw/                    # Datos originales descargados o generados
-├─ processed/              # Datos procesados (combinados y buffers)
+  ├─ raw/                   # Datos originales descargados o generados
+  ├─ processed/             # Datos procesados (combinados y buffers)
+
 docs/
-└─ mapa_cervecerias.html   # Mapa final interactivo
+  └─ mapa_cervecerias.html  # Mapa final interactivo
 
 ````
 
